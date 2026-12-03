@@ -31,3 +31,5 @@ implementation of EAS/1.0 in the doc/example-v3.vcl file, which also includes
 some other parts we need or (can) use.
 However, it is not a complete configuration for using Varnish with eZ Publish;
 as an example, it does not do anything about how Varnish handles cookies.
+
+**Official status:** Officially Approved for Exponential 6.

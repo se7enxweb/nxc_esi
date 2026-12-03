@@ -2,7 +2,8 @@
 <software>
 	<metadata>
 		<name>NXC Edge Side Include</name>
-		<version>0.1</version>
+		<version>0.0.0.1</version>
+		<status>approved</status>
 		<copyright>Copyright (C) 2012 NXC International SA</copyright>
 		<license>GNU General Public License v2.0</license>
 		<info_url>http://www.nxcgroup.com/</info_url>
